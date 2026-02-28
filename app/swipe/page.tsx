@@ -108,7 +108,7 @@ export default function SwipePage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-900">
+    <div className="h-dvh flex flex-col bg-slate-900">
       {/* Top bar */}
       <div className="flex items-center justify-between px-4 pt-4 pb-3 shrink-0">
         <a href="/" className="text-slate-400 text-sm">← Add listing</a>

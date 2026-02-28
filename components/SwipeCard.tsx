@@ -13,15 +13,13 @@ export function SwipeCard({ department }: SwipeCardProps) {
 
   return (
     <div className="w-full h-full rounded-3xl overflow-hidden shadow-2xl bg-white flex flex-col">
-      {/* iframe — fully interactive, scrollable */}
-      <div className="flex-1 overflow-hidden">
-        <iframe
-          src={department.url}
-          className="w-full h-full border-0"
-          sandbox="allow-scripts allow-same-origin allow-forms"
-          title={department.name || department.url}
-        />
-      </div>
+      {/* iframe — flex-1 + min-h-0 so it fills all remaining card height */}
+      <iframe
+        src={department.url}
+        className="flex-1 min-h-0 w-full border-0"
+        sandbox="allow-scripts allow-same-origin allow-forms"
+        title={department.name || department.url}
+      />
 
       {/* Info bar */}
       <div className="shrink-0 p-4 bg-white border-t border-slate-100">
