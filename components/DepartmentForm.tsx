@@ -21,7 +21,7 @@ export function DepartmentForm() {
     try {
       new URL(url)
     } catch {
-      setError('Please enter a valid URL (e.g. https://company.com/dept)')
+      setError('Please enter a valid URL (e.g. https://airbnb.com/rooms/123)')
       return
     }
 
@@ -42,21 +42,21 @@ export function DepartmentForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-4">
       <div className="space-y-2">
-        <Label htmlFor="name">Department name <span className="text-slate-400 font-normal">(optional)</span></Label>
+        <Label htmlFor="name">Name or address <span className="text-slate-400 font-normal">(optional)</span></Label>
         <Input
           id="name"
-          placeholder="e.g. Engineering, Marketing…"
+          placeholder="e.g. Cozy studio in Palermo…"
           value={name}
           onChange={(e) => setName(e.target.value)}
         />
       </div>
 
       <div className="space-y-2">
-        <Label htmlFor="url">Department URL</Label>
+        <Label htmlFor="url">Listing URL</Label>
         <Input
           id="url"
           type="url"
-          placeholder="https://company.com/team/engineering"
+          placeholder="https://airbnb.com/rooms/123"
           value={url}
           onChange={(e) => setUrl(e.target.value)}
           required
@@ -71,7 +71,7 @@ export function DepartmentForm() {
         className="w-full bg-rose-500 hover:bg-rose-600"
         disabled={isPending}
       >
-        {isPending ? 'Submitting…' : 'Submit & start swiping →'}
+        {isPending ? 'Submitting…' : 'Submit & start browsing →'}
       </Button>
     </form>
   )

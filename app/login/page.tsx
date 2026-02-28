@@ -38,9 +38,9 @@ export default function LoginPage() {
     <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-rose-50 to-pink-100 p-4">
       <Card className="w-full max-w-sm shadow-xl">
         <CardHeader className="text-center">
-          <div className="text-5xl mb-2">💼</div>
-          <CardTitle className="text-2xl font-bold">DeptMatch</CardTitle>
-          <CardDescription>Swipe to find your department match</CardDescription>
+          <div className="text-5xl mb-2">🏠</div>
+          <CardTitle className="text-2xl font-bold">AptMatch</CardTitle>
+          <CardDescription>Find your perfect apartment together</CardDescription>
         </CardHeader>
         <CardContent>
           {sent ? (
@@ -54,11 +54,11 @@ export default function LoginPage() {
           ) : (
             <form onSubmit={handleLogin} className="space-y-4">
               <div className="space-y-2">
-                <Label htmlFor="email">Work email</Label>
+                <Label htmlFor="email">Email</Label>
                 <Input
                   id="email"
                   type="email"
-                  placeholder="you@company.com"
+                  placeholder="you@email.com"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required

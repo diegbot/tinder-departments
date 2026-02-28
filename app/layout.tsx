@@ -5,8 +5,8 @@ import "./globals.css"
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" })
 
 export const metadata: Metadata = {
-  title: "DeptMatch — Tinder for Departments",
-  description: "Swipe to find your department match",
+  title: "AptMatch — Tinder for Apartments",
+  description: "Browse apartments together and find your perfect match",
 }
 
 export const viewport: Viewport = {

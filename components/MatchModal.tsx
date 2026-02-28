@@ -11,12 +11,12 @@ import { Badge } from '@/components/ui/badge'
 
 type MatchModalProps = {
   open: boolean
-  departmentName: string | null
-  departmentUrl: string
+  apartmentName: string | null
+  apartmentUrl: string
   onClose: () => void
 }
 
-export function MatchModal({ open, departmentName, departmentUrl, onClose }: MatchModalProps) {
+export function MatchModal({ open, apartmentName, apartmentUrl, onClose }: MatchModalProps) {
   return (
     <Dialog open={open} onOpenChange={(v) => !v && onClose()}>
       <DialogContent className="max-w-sm mx-auto text-center">
@@ -34,10 +34,10 @@ export function MatchModal({ open, departmentName, departmentUrl, onClose }: Mat
 
           <div className="rounded-xl border border-rose-200 bg-rose-50 p-4 space-y-2">
             <p className="font-semibold text-slate-800 text-lg">
-              {departmentName || 'This department'}
+              {apartmentName || 'This apartment'}
             </p>
             <Badge variant="secondary" className="text-xs font-mono break-all">
-              {departmentUrl}
+              {apartmentUrl}
             </Badge>
           </div>
 
@@ -50,7 +50,7 @@ export function MatchModal({ open, departmentName, departmentUrl, onClose }: Mat
           onClick={onClose}
           className="w-full bg-rose-500 hover:bg-rose-600"
         >
-          Keep swiping
+          Keep browsing
         </Button>
       </DialogContent>
     </Dialog>

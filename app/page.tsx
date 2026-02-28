@@ -15,15 +15,15 @@ export default async function HomePage() {
     <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-rose-50 to-pink-100 p-4">
       <div className="w-full max-w-sm space-y-4">
         <div className="text-center">
-          <h1 className="text-3xl font-black text-slate-800">💼 DeptMatch</h1>
+          <h1 className="text-3xl font-black text-slate-800">🏠 AptMatch</h1>
           <p className="text-sm text-slate-500 mt-1">{user.email}</p>
         </div>
 
         <Card className="shadow-xl">
           <CardHeader>
-            <CardTitle>Add a department</CardTitle>
+            <CardTitle>Add an apartment</CardTitle>
             <CardDescription>
-              Submit a department URL to add it to the swipe queue
+              Paste a listing URL and it will appear in the browse queue
             </CardDescription>
           </CardHeader>
           <CardContent>
@@ -35,7 +35,7 @@ export default async function HomePage() {
           <CardContent className="pt-4">
             <a href="/swipe">
               <Button variant="outline" className="w-full">
-                Start swiping without submitting →
+                Browse without adding →
               </Button>
             </a>
           </CardContent>
